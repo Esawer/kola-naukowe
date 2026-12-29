@@ -19,6 +19,9 @@ Co zawiera aplikacja:
 
 Dane trzymane są w dwóch modelach: `Club` (koło naukowe) i `Activity` (wydarzenie), powiązanych relacją jeden do wielu (`Activity.club`).
 
+## Dokumentacja
+Pełna dokumentacja projektu znajduje się w katalogu docs: [tutaj](https://github.com/Esawer/kola-naukowe/blob/5d26eb558d530c58d20bbb8286b4bfe94d2cc5a7/docs/Ko%C5%82a%20Naukowe%20Dokumentacja.pdf)
+
 ## 🛠️ Technologie
 
 | Technologia | Wersja | Do czego |
